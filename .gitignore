@@ -16,3 +16,18 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# Gradle / JVM 构建产物
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+out/
+*.class
+# 本地验证工作目录与生成的报告(可由 run-demo.sh 重建)
+reports/
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
